@@ -1,0 +1,26 @@
+# My Pitch Academy — site statique
+DirectoryIndex index.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Anciennes adresses du site WordPress -> nouvelles pages
+RewriteRule ^(index\.php/)?de0a1/?$ /entreprise-cle-en-main.html [R=301,L]
+RewriteRule ^(index\.php/)?crm/?$ /crm-erp.html [R=301,L]
+RewriteRule ^(index\.php/)?ton-pitch-deck/?$ /pitch-deck.html [R=301,L]
+RewriteRule ^(index\.php/)?contact/?$ /contact.html [R=301,L]
+RewriteRule ^(index\.php/)?confirmation/?$ /confirmation.html [R=301,L]
+RewriteRule ^(index\.php/)?politique-de-confidentialite/?$ /politique-de-confidentialite.html [R=301,L]
+RewriteRule ^(index\.php/)?space-hub-membership-page/?$ /conditions-generales-de-vente.html [R=301,L]
+RewriteRule ^(index\.php/)?conditions-generales-de-vente-copy/?$ /politique-de-remboursement.html [R=301,L]
+RewriteRule ^index\.php/?$ / [R=301,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType text/css "access plus 1 day"
+ExpiresByType application/javascript "access plus 1 day"
+</IfModule>
